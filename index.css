@@ -1,0 +1,50 @@
+.border {
+    border: 2px solid black;
+}
+.container{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    margin: auto;
+    height: 140%;
+    width: 55%;
+}
+.bulb-img{
+    height: 30vh;
+    width: 25%;
+    margin: 10px;
+}
+.cat-img{
+    height: 30vh;
+    width: 35%;
+}
+.switch-board{
+    background-color: #918d8d;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Roboto';
+    font-weight: 500;
+    border-radius: 20px;
+    border-width: 0px;
+    margin-top: 50px;
+    padding: 20px;
+    height: 450px;
+    width: 700px;
+    margin-bottom: 200px;
+}
+.btn{
+    width: 250px;
+    padding: 40px;
+    font-size: 70px;
+    margin:auto;
+    font-weight: bold;
+    border-width: 0px;
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+
+}
